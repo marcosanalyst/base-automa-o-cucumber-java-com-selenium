@@ -1,4 +1,4 @@
-# BSEG Automation (Java + Cucumber + TestNG + Selenium)
+# BASE Automation (Java + Cucumber + TestNG + Selenium)
 
 ## Rodar
 ```bash
